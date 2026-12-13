@@ -21,6 +21,13 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="GLX-Chat-Knoten in Node-RED, verbunden mit dem Bot" title="GLX-Chat-Knoten in Node-RED, verbunden mit dem Bot"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Sende-Knoten bearbeiten" title="Sende-Knoten bearbeiten"></a>
+</p>
+
 ## 📖 Über GLX Chat Relay
 
 GLX Chat Relay bringt GLX Chat, deinen eigenen Messenger, in Node-RED. Deine Flows schicken Meldungen, Bilder und Buttons in den Chat und reagieren auf Befehle, genau wie mit den Telegram-Knoten, aber über deinen eigenen Server.
